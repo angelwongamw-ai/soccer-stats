@@ -63,3 +63,22 @@ form button:hover{filter:brightness(1.08)}
   .who h2{font-size:44px}
   form button{padding:0 14px}
 }
+
+/* Players, Teams and Top scorers pages */
+nav a.on{color:var(--green)}
+nav a.myteam.on{color:var(--bg);outline:2px solid var(--green);outline-offset:2px}
+.view{display:flex;flex-direction:column;gap:20px}
+.view h2{margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:48px;line-height:1}
+.view h2 span{color:var(--green)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px;font:inherit;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--green);color:var(--bg);border-color:var(--green)}
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:56px;font:inherit;cursor:pointer}
+.row:hover{border-color:var(--blue)}
+.row span{flex:1;display:flex;flex-direction:column}
+.row small{color:var(--soft);font-size:13px}
+.row b.big{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:32px;color:var(--green)}
+.rank{width:36px;height:36px;flex:none;border-radius:50%;background:var(--chip);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--blue)}
+.ranked{display:flex;flex-direction:column;gap:8px;max-width:720px}
+.count{margin:0;color:var(--soft)}

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1797806795">
 </head>
 <body>
 <header class="top">
@@ -18,10 +18,10 @@
       <span>Soccer Stats</span>
     </a>
     <nav>
-      <a href="#">Players</a>
-      <a href="#">Teams</a>
-      <a href="#">Top scorers</a>
-      <a class="myteam" href="#" id="myteam">My team: Barcelona</a>
+      <a href="#players">Players</a>
+      <a href="#teams">Teams</a>
+      <a href="#top-scorers">Top scorers</a>
+      <a class="myteam" href="#team-barcelona">My team: Barcelona</a>
     </nav>
   </div>
 </header>
@@ -41,14 +41,17 @@
     <p class="hint" id="hint"></p>
   </section>
 
-  <div id="matches" class="matches" aria-live="polite"></div>
-  <section id="result" aria-live="polite"></section>
+  <div id="home">
+    <div id="matches" class="matches" aria-live="polite"></div>
+    <section id="result" aria-live="polite"></section>
+  </div>
+  <section id="view" class="view" hidden></section>
   <p class="note" id="note"></p>
 </main>
 
 <footer class="wrap foot">Made by Angelito</footer>
 
 <script src="players.js?v=1797802512"></script>
-<script src="app.js?v=1797806668"></script>
+<script src="app.js?v=1797806795"></script>
 </body>
 </html>
