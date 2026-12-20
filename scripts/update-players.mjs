@@ -78,6 +78,8 @@ for (const list of ['topscorers', 'topassists', 'topyellowcards', 'topredcards']
 }
 console.log(`${byId.size} players from the top lists`);
 
+let complete = true;
+try {
 for (const team of teams) {
   for (let page = 1; page <= 3; page++) {
     const body = await get(`players?team=${team.id}&season=${SEASON}&page=${page}`);
@@ -87,12 +89,17 @@ for (const team of teams) {
   }
   console.log(`${team.name}: ${byId.size} players so far`);
 }
+} catch (err) {
+  // Out of requests for today, or another problem: keep what we have so far
+  console.log('Stopped early: ' + err.message);
+  complete = false;
+}
 const players = [...byId.values()].map(toPlayer).filter(Boolean);
 
-if (players.length < 100) throw new Error(`Only ${players.length} players found, not saving`);
+if (players.length < 20) throw new Error(`Only ${players.length} players found, not saving`);
 
 players.sort((a, b) => a.name.localeCompare(b.name));
-const info = { season: `${SEASON}-${String(SEASON + 1).slice(2)}`, updated: new Date().toISOString().slice(0, 10), source: 'API-Football' };
+const info = { season: `${SEASON}-${String(SEASON + 1).slice(2)}`, updated: new Date().toISOString().slice(0, 10), source: 'API-Football', complete };
 const out = `// Made automatically by scripts/update-players.mjs. Don't edit by hand.
 window.PLAYERS_INFO = ${JSON.stringify(info)};
 window.PLAYERS = ${JSON.stringify(players, null, 1)};

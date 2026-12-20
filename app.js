@@ -77,7 +77,7 @@
   // Say where the numbers come from
   const info = window.PLAYERS_INFO;
   document.getElementById('note').textContent = info
-    ? `La Liga ${info.season} season stats from ${info.source}. Updated ${info.updated}.`
+    ? `La Liga ${info.season} season stats from ${info.source}. Updated ${info.updated}.${info.complete === false ? ' More players are on the way.' : ''}`
     : 'Practice players for now. Real La Liga stats are on the way.';
 
   if (top[0]) show(top[0]);
