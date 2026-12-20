@@ -10,14 +10,19 @@ import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 const KEY = process.env.API_FOOTBALL_KEY;
 const SEASON = Number(process.env.SEASON || 2024);
 const LA_LIGA = 140; // API-Football's id for La Liga
-const WAIT_MS = Number(process.env.WAIT_MS ?? 7000); // the free plan allows 10 requests a minute
+const WAIT_MS = Number(process.env.WAIT_MS ?? 10000); // the free plan allows 10 requests a minute
 
 if (!KEY) { console.error('Missing API_FOOTBALL_KEY'); process.exit(1); }
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-async function get(path) {
+async function get(path, tries = 3) {
   const res = await fetch(`https://v3.football.api-sports.io/${path}`, { headers: { 'x-apisports-key': KEY } });
+  if (res.status === 429 && tries > 1) { // too fast: wait a minute and try again
+    console.log('Slowing down for a minute...');
+    await sleep(65000);
+    return get(path, tries - 1);
+  }
   if (!res.ok) throw new Error(`HTTP ${res.status} on ${path}: ${(await res.text()).slice(0, 300)}`);
   const body = await res.json();
   const errors = body.errors && Object.values(body.errors);
@@ -58,17 +63,25 @@ const teams = (await get(`teams?league=${LA_LIGA}&season=${SEASON}`)).response.m
 console.log(`${teams.length} teams`);
 
 const byId = new Map();
+function add(rec) {
+  // A player can show up more than once (moved teams, or in a top list too): join their stats
+  const had = byId.get(rec.player.id);
+  if (!had) { byId.set(rec.player.id, rec); return; }
+  const key = s => `${s.team.id}-${s.league.id}`;
+  const seen = new Set(had.statistics.map(key));
+  had.statistics.push(...rec.statistics.filter(s => !seen.has(key(s))));
+}
+
+// Top scorers, assists and cards first, so the famous players are always in
+for (const list of ['topscorers', 'topassists', 'topyellowcards', 'topredcards']) {
+  (await get(`players/${list}?league=${LA_LIGA}&season=${SEASON}`)).response.forEach(add);
+}
+console.log(`${byId.size} players from the top lists`);
+
 for (const team of teams) {
   for (let page = 1; page <= 3; page++) {
     const body = await get(`players?team=${team.id}&season=${SEASON}&page=${page}`);
-    for (const rec of body.response) {
-      // A player who moved between two La Liga teams shows up twice: join their stats
-      const had = byId.get(rec.player.id);
-      if (!had) { byId.set(rec.player.id, rec); continue; }
-      const key = s => `${s.team.id}-${s.league.id}`;
-      const seen = new Set(had.statistics.map(key));
-      had.statistics.push(...rec.statistics.filter(s => !seen.has(key(s))));
-    }
+    body.response.forEach(add);
     if (page >= body.paging.total) break;
     if (page === 3) console.log(`Warning: ${team.name} has more than 3 pages, some players skipped`);
   }
