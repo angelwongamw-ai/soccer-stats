@@ -83,5 +83,8 @@
     ? `La Liga ${info.season} season stats from ${info.source}. Updated ${info.updated}.${info.complete === false ? ' More players are on the way.' : ''}`
     : 'Practice players for now. Real La Liga stats are on the way.';
 
-  if (top[0]) show(top[0]);
+  // The player shown when the page opens (falls back to the top scorer)
+  const FIRST_PLAYER = 'Lamine Yamal';
+  const first = players.find(p => p.name === FIRST_PLAYER) || top[0];
+  if (first) show(first);
 }
