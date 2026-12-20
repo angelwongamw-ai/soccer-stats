@@ -19,7 +19,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function getPage(page) {
   const url = `https://v3.football.api-sports.io/players?league=${LA_LIGA}&season=${SEASON}&page=${page}`;
   const res = await fetch(url, { headers: { 'x-apisports-key': KEY } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} on page ${page}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status} on page ${page}: ${(await res.text()).slice(0, 300)}`);
   const body = await res.json();
   const errors = body.errors && Object.values(body.errors);
   if (errors && errors.length) throw new Error('API error: ' + errors.join('; '));
