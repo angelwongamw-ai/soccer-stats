@@ -10,6 +10,9 @@
   const plain = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+  // First letters of the name, for players with no shirt number
+  const initials = n => n.replace(/[^\p{L} ]/gu, '').split(' ').filter(Boolean).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+
   const facts = p => [
     ['Position', p.position], ['Age', p.age], ['Height', p.height ? p.height.toFixed(2) + ' m' : '—'],
     ['Country', p.country], ['Shirt number', p.number], ['Team', p.team]
@@ -25,7 +28,7 @@
     result.innerHTML = `
       <article class="card">
         <div class="who">
-          <div class="num">#${esc(p.number)}</div>
+          <div class="num">${p.number === '—' ? esc(initials(p.name)) : '#' + esc(p.number)}</div>
           <div><h2>${esc(p.name)}</h2><p>${p.fullName && p.fullName !== p.name ? esc(p.fullName) + ' · ' : ''}${esc(p.team)} · La Liga</p></div>
         </div>
         <div class="facts">${facts(p).map(([l, v]) => `<div class="fact"><small>${l}</small><b>${esc(v)}</b></div>`).join('')}</div>
