@@ -1,5 +1,7 @@
 {
   const players = window.PLAYERS || [];
+  // The data calls some attackers "Forward": use one name for both
+  players.forEach(p => { if (p.position === 'Forward') p.position = 'Attacker'; });
   const $ = id => document.getElementById(id);
   const form = $('search'), input = $('q'), result = $('result'), matches = $('matches');
   const hint = $('hint'), home = $('home'), view = $('view');

@@ -43,7 +43,7 @@ function toPlayer({ player, statistics }) {
   return {
     name: player.name,
     fullName: [player.firstname, player.lastname].filter(Boolean).join(' '),
-    position: last.games.position || '—',
+    position: last.games.position === 'Forward' ? 'Attacker' : (last.games.position || '—'),
     age: player.age ?? '—',
     height: Number.isFinite(cm) ? Number((cm / 100).toFixed(2)) : null,
     country: player.nationality || '—',
