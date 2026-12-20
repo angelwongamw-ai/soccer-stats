@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soccer Stats</title>
+<meta name="claude:search" content="A dark, stadium-at-night website for looking up La Liga soccer players. Type a player's name in the search box to see their position, age, height, country, shirt number, team, goals, assists, games, minutes and cards. Neon green and sky blue on deep navy, like a player stats card or sports stats site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg>
+      <span>Soccer Stats</span>
+    </a>
+    <nav>
+      <a href="#">Players</a>
+      <a href="#">Teams</a>
+      <a href="#">Top scorers</a>
+      <a class="myteam" href="#" id="myteam">My team: Barcelona</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="league">La Liga · Spain</p>
+    <h1>Find any <span>player</span></h1>
+    <form id="search" role="search">
+      <label for="q" class="sr">Player name</label>
+      <input id="q" type="search" placeholder="Type a player's name…" autocomplete="off">
+      <button type="submit">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        Search
+      </button>
+    </form>
+    <p class="hint" id="hint"></p>
+  </section>
+
+  <div id="matches" class="matches" aria-live="polite"></div>
+  <section id="result" aria-live="polite"></section>
+  <p class="note">Practice players for now. Real La Liga stats come in the next step.</p>
+</main>
+
+<footer class="wrap foot">Made by Angelito</footer>
+
+<script src="players.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
