@@ -10,19 +10,19 @@ import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 const KEY = process.env.API_FOOTBALL_KEY;
 const SEASON = Number(process.env.SEASON || 2024);
 const LA_LIGA = 140; // API-Football's id for La Liga
-const WAIT_MS = 7000; // the free plan allows 10 requests a minute
+const WAIT_MS = Number(process.env.WAIT_MS ?? 7000); // the free plan allows 10 requests a minute
 
 if (!KEY) { console.error('Missing API_FOOTBALL_KEY'); process.exit(1); }
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-async function getPage(page) {
-  const url = `https://v3.football.api-sports.io/players?league=${LA_LIGA}&season=${SEASON}&page=${page}`;
-  const res = await fetch(url, { headers: { 'x-apisports-key': KEY } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} on page ${page}: ${(await res.text()).slice(0, 300)}`);
+async function get(path) {
+  const res = await fetch(`https://v3.football.api-sports.io/${path}`, { headers: { 'x-apisports-key': KEY } });
+  if (!res.ok) throw new Error(`HTTP ${res.status} on ${path}: ${(await res.text()).slice(0, 300)}`);
   const body = await res.json();
   const errors = body.errors && Object.values(body.errors);
   if (errors && errors.length) throw new Error('API error: ' + errors.join('; '));
+  await sleep(WAIT_MS);
   return body;
 }
 
@@ -53,19 +53,28 @@ function toPlayer({ player, statistics }) {
   };
 }
 
-const players = [];
-let page = 1, total = 1;
-do {
-  const body = await getPage(page);
-  total = body.paging.total;
-  for (const rec of body.response) {
-    const p = toPlayer(rec);
-    if (p) players.push(p);
+// The free plan only allows 3 pages per search, so we ask team by team.
+const teams = (await get(`teams?league=${LA_LIGA}&season=${SEASON}`)).response.map(t => t.team);
+console.log(`${teams.length} teams`);
+
+const byId = new Map();
+for (const team of teams) {
+  for (let page = 1; page <= 3; page++) {
+    const body = await get(`players?team=${team.id}&season=${SEASON}&page=${page}`);
+    for (const rec of body.response) {
+      // A player who moved between two La Liga teams shows up twice: join their stats
+      const had = byId.get(rec.player.id);
+      if (!had) { byId.set(rec.player.id, rec); continue; }
+      const key = s => `${s.team.id}-${s.league.id}`;
+      const seen = new Set(had.statistics.map(key));
+      had.statistics.push(...rec.statistics.filter(s => !seen.has(key(s))));
+    }
+    if (page >= body.paging.total) break;
+    if (page === 3) console.log(`Warning: ${team.name} has more than 3 pages, some players skipped`);
   }
-  console.log(`Page ${page}/${total}: ${players.length} players so far`);
-  page++;
-  if (page <= total) await sleep(WAIT_MS);
-} while (page <= total);
+  console.log(`${team.name}: ${byId.size} players so far`);
+}
+const players = [...byId.values()].map(toPlayer).filter(Boolean);
 
 if (players.length < 100) throw new Error(`Only ${players.length} players found, not saving`);
 
