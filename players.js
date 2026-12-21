@@ -1,5 +1,5 @@
 // Made automatically by scripts/update-players.mjs. Don't edit by hand.
-window.PLAYERS_INFO = {"season":"2024-25","updated":"2026-12-20","source":"API-Football","complete":false};
+window.PLAYERS_INFO = {"season":"2024-25","updated":"2026-12-21","source":"API-Football","complete":true};
 window.PLAYERS = [
  {
   "name": "A. Abqar",
@@ -452,7 +452,7 @@ window.PLAYERS = [
  {
   "name": "A. Sørloth",
   "fullName": "Alexander Sørloth",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 30,
   "height": 1.96,
   "country": "Norway",
@@ -546,6 +546,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Abdón Prats",
+  "fullName": "Abdón Roger Prats Bastidas",
+  "position": "Attacker",
+  "age": 33,
+  "height": 1.81,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 2,
+  "assists": 0,
+  "games": 24,
+  "minutes": 435,
+  "yellow": 4,
+  "red": 0
+ },
+ {
   "name": "Abdulay Bah",
   "fullName": "Abdulai Juma Bah",
   "position": "Defender",
@@ -580,7 +596,7 @@ window.PLAYERS = [
  {
   "name": "Abel Ruiz",
   "fullName": "Abel Ruiz Ortega",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 26,
   "height": 1.82,
   "country": "Spain",
@@ -607,6 +623,22 @@ window.PLAYERS = [
   "games": 13,
   "minutes": 876,
   "yellow": 2,
+  "red": 0
+ },
+ {
+  "name": "Adri Embarba",
+  "fullName": "Adrián Embarba Blázquez",
+  "position": "Attacker",
+  "age": 33,
+  "height": 1.73,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 1,
+  "assists": 1,
+  "games": 35,
+  "minutes": 1607,
+  "yellow": 4,
   "red": 0
  },
  {
@@ -1012,7 +1044,7 @@ window.PLAYERS = [
  {
   "name": "Álvaro Djaló",
   "fullName": "Álvaro Djaló Dias Fernandes",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 26,
   "height": 1.75,
   "country": "Spain",
@@ -1039,6 +1071,22 @@ window.PLAYERS = [
   "games": 38,
   "minutes": 746,
   "yellow": 2,
+  "red": 0
+ },
+ {
+  "name": "Álvaro García",
+  "fullName": "Álvaro García Rivera",
+  "position": "Midfielder",
+  "age": 33,
+  "height": 1.67,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 4,
+  "assists": 5,
+  "games": 36,
+  "minutes": 2565,
+  "yellow": 4,
   "red": 0
  },
  {
@@ -1151,6 +1199,22 @@ window.PLAYERS = [
   "games": 35,
   "minutes": 2736,
   "yellow": 10,
+  "red": 0
+ },
+ {
+  "name": "Antonio Sánchez",
+  "fullName": "Antonio Sánchez Navarro",
+  "position": "Midfielder",
+  "age": 28,
+  "height": 1.79,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 33,
+  "minutes": 1384,
+  "yellow": 3,
   "red": 0
  },
  {
@@ -1380,7 +1444,7 @@ window.PLAYERS = [
  {
   "name": "B. Yıldırım",
   "fullName": "Bertuğ Özgür Yıldırım",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 23,
   "height": 1.91,
   "country": "Türkiye",
@@ -1572,7 +1636,7 @@ window.PLAYERS = [
  {
   "name": "C. Bakambu",
   "fullName": "Cédric Bakambu",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 34,
   "height": 1.82,
   "country": "Congo DR",
@@ -1647,6 +1711,22 @@ window.PLAYERS = [
   "games": 16,
   "minutes": 1149,
   "yellow": 0,
+  "red": 0
+ },
+ {
+  "name": "C. Larin",
+  "fullName": "Cyle Christopher Larin",
+  "position": "Attacker",
+  "age": 30,
+  "height": 1.88,
+  "country": "Canada",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 7,
+  "assists": 2,
+  "games": 32,
+  "minutes": 1779,
+  "yellow": 4,
   "red": 0
  },
  {
@@ -1890,6 +1970,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Chiquinho",
+  "fullName": "Francisco Jorge Tavares Oliveira",
+  "position": "Attacker",
+  "age": 26,
+  "height": 1.79,
+  "country": "Portugal",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 8,
+  "minutes": 160,
+  "yellow": 2,
+  "red": 0
+ },
+ {
   "name": "Christantus Uche",
   "fullName": "Christantus Ugonna Uche",
   "position": "Midfielder",
@@ -1935,6 +2031,22 @@ window.PLAYERS = [
   "games": 30,
   "minutes": 1014,
   "yellow": 4,
+  "red": 0
+ },
+ {
+  "name": "Copete",
+  "fullName": "José Manuel Arias Copete",
+  "position": "Defender",
+  "age": 26,
+  "height": 1.92,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 34,
+  "minutes": 1537,
+  "yellow": 6,
   "red": 0
  },
  {
@@ -2034,6 +2146,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "D. Greif",
+  "fullName": "Dominik Greif",
+  "position": "Goalkeeper",
+  "age": 28,
+  "height": 1.97,
+  "country": "Slovakia",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 38,
+  "minutes": 2790,
+  "yellow": 1,
+  "red": 0
+ },
+ {
   "name": "D. Horkaš",
   "fullName": "Dinko Horkaš",
   "position": "Goalkeeper",
@@ -2052,7 +2180,7 @@ window.PLAYERS = [
  {
   "name": "D. Lukebakio",
   "fullName": "Dodi Lukebakio Ngandoli",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 28,
   "height": 1.87,
   "country": "Belgium",
@@ -2066,9 +2194,25 @@ window.PLAYERS = [
   "red": 1
  },
  {
+  "name": "D. Luna",
+  "fullName": "Daniel Andrés Luna García",
+  "position": "Midfielder",
+  "age": 22,
+  "height": 1.79,
+  "country": "Colombia",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 21,
+  "minutes": 23,
+  "yellow": 0,
+  "red": 0
+ },
+ {
   "name": "D. Machís",
   "fullName": "Darwin Daniel Machís Marcano",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 33,
   "height": 1.7,
   "country": "Venezuela",
@@ -2143,6 +2287,22 @@ window.PLAYERS = [
   "games": 36,
   "minutes": 944,
   "yellow": 3,
+  "red": 0
+ },
+ {
+  "name": "Dani Cárdenas",
+  "fullName": "Daniel Cárdenas Lindez",
+  "position": "Goalkeeper",
+  "age": 28,
+  "height": 1.86,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 0,
+  "assists": 0,
+  "games": 38,
+  "minutes": 540,
+  "yellow": 0,
   "red": 0
  },
  {
@@ -2706,6 +2866,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "E. Eto&apos;o Pineda",
+  "fullName": "Etienne Eto'o Pineda",
+  "position": "Attacker",
+  "age": 23,
+  "height": 1.91,
+  "country": "Cameroon",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 0,
+  "assists": 0,
+  "games": 10,
+  "minutes": 44,
+  "yellow": 0,
+  "red": 0
+ },
+ {
   "name": "E. Loiodice",
   "fullName": "Enzo Lilian Marin Loiodice",
   "position": "Midfielder",
@@ -2868,7 +3044,7 @@ window.PLAYERS = [
  {
   "name": "F. Cervi",
   "fullName": "Franco Emanuel Cervi",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 32,
   "height": 1.66,
   "country": "Argentina",
@@ -2996,7 +3172,7 @@ window.PLAYERS = [
  {
   "name": "Fábio Silva",
   "fullName": "Fábio Daniel Soares Silva",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 24,
   "height": 1.85,
   "country": "Portugal",
@@ -3145,12 +3321,12 @@ window.PLAYERS = [
   "height": 1.75,
   "country": "Spain",
   "number": "—",
-  "team": "Valencia",
+  "team": "Rayo Vallecano",
   "goals": 0,
   "assists": 0,
-  "games": 26,
-  "minutes": 553,
-  "yellow": 1,
+  "games": 57,
+  "minutes": 1157,
+  "yellow": 2,
   "red": 0
  },
  {
@@ -3764,7 +3940,7 @@ window.PLAYERS = [
  {
   "name": "Ilias Akhomach",
   "fullName": "Ilias Akhomach Chakkour",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 21,
   "height": 1.75,
   "country": "Morocco",
@@ -3842,6 +4018,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Isi Palazón",
+  "fullName": "Isaac Palazón Camacho",
+  "position": "Midfielder",
+  "age": 31,
+  "height": 1.69,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 4,
+  "assists": 4,
+  "games": 35,
+  "minutes": 2189,
+  "yellow": 5,
+  "red": 0
+ },
+ {
   "name": "Israel",
   "fullName": "Israel Dominguez Velasco",
   "position": "Attacker",
@@ -3892,7 +4084,7 @@ window.PLAYERS = [
  {
   "name": "Iván Sánchez",
   "fullName": "Iván Sánchez Aguayo",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 33,
   "height": 1.71,
   "country": "Spain",
@@ -4098,6 +4290,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "J. Mojica",
+  "fullName": "Johan Andrés Mojica Palacio",
+  "position": "Defender",
+  "age": 33,
+  "height": 1.85,
+  "country": "Colombia",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 1,
+  "assists": 2,
+  "games": 37,
+  "minutes": 2753,
+  "yellow": 5,
+  "red": 0
+ },
+ {
   "name": "J. Musso",
   "fullName": "Juan Agustín Musso",
   "position": "Goalkeeper",
@@ -4287,6 +4495,22 @@ window.PLAYERS = [
   "games": 31,
   "minutes": 2391,
   "yellow": 6,
+  "red": 0
+ },
+ {
+  "name": "Javi Llabrés",
+  "fullName": "Javier Llabrés Exposito",
+  "position": "Attacker",
+  "age": 23,
+  "height": 1.74,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 1,
+  "minutes": 58,
+  "yellow": 0,
   "red": 0
  },
  {
@@ -4640,6 +4864,22 @@ window.PLAYERS = [
   "minutes": 851,
   "yellow": 3,
   "red": 0
+ },
+ {
+  "name": "Jorge de Frutos",
+  "fullName": "Jorge de Frutos Sebastián",
+  "position": "Attacker",
+  "age": 28,
+  "height": 1.73,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 6,
+  "assists": 3,
+  "games": 36,
+  "minutes": 2512,
+  "yellow": 3,
+  "red": 1
  },
  {
   "name": "Jorge Herrando",
@@ -5081,7 +5321,7 @@ window.PLAYERS = [
   "height": 1.84,
   "country": "Spain",
   "number": "—",
-  "team": "Valladolid",
+  "team": "Rayo Vallecano",
   "goals": 2,
   "assists": 0,
   "games": 19,
@@ -5188,7 +5428,7 @@ window.PLAYERS = [
  {
   "name": "L. Antonetti",
   "fullName": "Leandro Antonetti López",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 23,
   "height": 1.89,
   "country": "Puerto Rico",
@@ -5359,6 +5599,22 @@ window.PLAYERS = [
   "games": 38,
   "minutes": 768,
   "yellow": 1,
+  "red": 0
+ },
+ {
+  "name": "Leo Román",
+  "fullName": "Leonardo Román Riquelme",
+  "position": "Goalkeeper",
+  "age": 25,
+  "height": 1.89,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 7,
+  "minutes": 630,
+  "yellow": 0,
   "red": 0
  },
  {
@@ -5620,7 +5876,7 @@ window.PLAYERS = [
  {
   "name": "M. El Haddadi",
   "fullName": "Munir El Haddadi Mohamed",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 30,
   "height": 1.75,
   "country": "Morocco",
@@ -5657,7 +5913,7 @@ window.PLAYERS = [
   "height": 1.88,
   "country": "Serbia",
   "number": "—",
-  "team": "Leganes",
+  "team": "Mallorca",
   "goals": 1,
   "assists": 0,
   "games": 26,
@@ -5714,6 +5970,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "M. Valjent",
+  "fullName": "Martin Valjent",
+  "position": "Defender",
+  "age": 30,
+  "height": 1.87,
+  "country": "Slovakia",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 3,
+  "assists": 0,
+  "games": 31,
+  "minutes": 2765,
+  "yellow": 4,
+  "red": 0
+ },
+ {
   "name": "Malcom Adu",
   "fullName": "Malcom Abdulai Ares Djaló",
   "position": "Attacker",
@@ -5759,6 +6031,22 @@ window.PLAYERS = [
   "games": 28,
   "minutes": 990,
   "yellow": 2,
+  "red": 0
+ },
+ {
+  "name": "Manu Morlanes",
+  "fullName": "Manuel Morlanes Ariño",
+  "position": "Midfielder",
+  "age": 26,
+  "height": 1.78,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 23,
+  "minutes": 1341,
+  "yellow": 7,
   "red": 0
  },
  {
@@ -5840,6 +6128,22 @@ window.PLAYERS = [
   "minutes": 1623,
   "yellow": 4,
   "red": 1
+ },
+ {
+  "name": "Marc Domenech",
+  "fullName": "Marc Hidalgo Domenech",
+  "position": "Attacker",
+  "age": 19,
+  "height": 1.82,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 22,
+  "minutes": 305,
+  "yellow": 0,
+  "red": 0
  },
  {
   "name": "Marc Roca",
@@ -6034,6 +6338,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Mateu Morey",
+  "fullName": "Mateu Jaume Morey Bauzà",
+  "position": "Defender",
+  "age": 25,
+  "height": 1.73,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 34,
+  "minutes": 763,
+  "yellow": 1,
+  "red": 0
+ },
+ {
   "name": "Miguel de la Fuente",
   "fullName": "Miguel de la Fuente Escudero",
   "position": "Attacker",
@@ -6142,6 +6462,22 @@ window.PLAYERS = [
   "assists": 0,
   "games": 3,
   "minutes": 19,
+  "yellow": 0,
+  "red": 0
+ },
+ {
+  "name": "Miquel Salas",
+  "fullName": "Miquel Jan Salas Franch",
+  "position": "Midfielder",
+  "age": 20,
+  "height": 1.82,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 15,
+  "minutes": 44,
   "yellow": 0,
   "red": 0
  },
@@ -6276,7 +6612,7 @@ window.PLAYERS = [
  {
   "name": "N. Pépé",
   "fullName": "Nicolas Pépé",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 30,
   "height": 1.83,
   "country": "Côte d'Ivoire",
@@ -6308,7 +6644,7 @@ window.PLAYERS = [
  {
   "name": "N. Ünüvar",
   "fullName": "Naci Ünüvar",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 22,
   "height": 1.68,
   "country": "Türkiye",
@@ -6329,7 +6665,7 @@ window.PLAYERS = [
   "height": 1.8,
   "country": "Spain",
   "number": "—",
-  "team": "Osasuna",
+  "team": "Mallorca",
   "goals": 0,
   "assists": 0,
   "games": 5,
@@ -6466,6 +6802,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Ó. Trejo",
+  "fullName": "Óscar Guido Trejo",
+  "position": "Midfielder",
+  "age": 37,
+  "height": 1.8,
+  "country": "Argentina",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 1,
+  "assists": 0,
+  "games": 19,
+  "minutes": 489,
+  "yellow": 1,
+  "red": 0
+ },
+ {
   "name": "Odriozola",
   "fullName": "Álvaro Odriozola Arzallus",
   "position": "Defender",
@@ -6496,6 +6848,22 @@ window.PLAYERS = [
   "minutes": 1628,
   "yellow": 2,
   "red": 0
+ },
+ {
+  "name": "Omar Mascarell",
+  "fullName": "Omar Mascarell González",
+  "position": "Midfielder",
+  "age": 32,
+  "height": 1.81,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 1,
+  "assists": 0,
+  "games": 37,
+  "minutes": 2009,
+  "yellow": 5,
+  "red": 1
  },
  {
   "name": "Oriol Romeu",
@@ -6674,6 +7042,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Pablo Maffeo",
+  "fullName": "Pablo Carmine Maffeo Becerra",
+  "position": "Defender",
+  "age": 28,
+  "height": 1.72,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 2,
+  "games": 30,
+  "minutes": 2376,
+  "yellow": 7,
+  "red": 0
+ },
+ {
   "name": "Pablo Marín",
   "fullName": "Pablo Marín Tejada",
   "position": "Midfielder",
@@ -6772,7 +7156,7 @@ window.PLAYERS = [
  {
   "name": "Pau Victor",
   "fullName": "Pau Victor Delgado",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 24,
   "height": 1.84,
   "country": "Spain",
@@ -6863,6 +7247,38 @@ window.PLAYERS = [
   "games": 1,
   "minutes": 15,
   "yellow": 0,
+  "red": 0
+ },
+ {
+  "name": "Pelayo Fernández",
+  "fullName": "Pelayo Fernández Balboa",
+  "position": "Defender",
+  "age": 22,
+  "height": 1.9,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 0,
+  "assists": 0,
+  "games": 25,
+  "minutes": 104,
+  "yellow": 1,
+  "red": 0
+ },
+ {
+  "name": "Pep Chavarría",
+  "fullName": "Josep María Chavarría Pérez",
+  "position": "Defender",
+  "age": 27,
+  "height": 1.74,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 0,
+  "assists": 1,
+  "games": 36,
+  "minutes": 2589,
+  "yellow": 3,
   "red": 0
  },
  {
@@ -7007,6 +7423,22 @@ window.PLAYERS = [
   "games": 35,
   "minutes": 2659,
   "yellow": 1,
+  "red": 0
+ },
+ {
+  "name": "R. Nteka",
+  "fullName": "Randy Nteka",
+  "position": "Midfielder",
+  "age": 28,
+  "height": 1.89,
+  "country": "France",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 3,
+  "assists": 0,
+  "games": 24,
+  "minutes": 1137,
+  "yellow": 6,
   "red": 0
  },
  {
@@ -7156,7 +7588,7 @@ window.PLAYERS = [
  {
   "name": "Raphinha",
   "fullName": "Raphael Dias Belloli",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 29,
   "height": 1.76,
   "country": "Brazil",
@@ -7214,6 +7646,22 @@ window.PLAYERS = [
   "assists": 0,
   "games": 25,
   "minutes": 258,
+  "yellow": 0,
+  "red": 0
+ },
+ {
+  "name": "Raúl de Tomás",
+  "fullName": "Raúl de Tomás Gómez",
+  "position": "Attacker",
+  "age": 31,
+  "height": 1.8,
+  "country": "Spain",
+  "number": "—",
+  "team": "Rayo Vallecano",
+  "goals": 0,
+  "assists": 0,
+  "games": 2,
+  "minutes": 29,
   "yellow": 0,
   "red": 0
  },
@@ -7289,18 +7737,18 @@ window.PLAYERS = [
   "height": 1.78,
   "country": "Spain",
   "number": "—",
-  "team": "Real Sociedad",
-  "goals": 1,
+  "team": "Mallorca",
+  "goals": 2,
   "assists": 0,
-  "games": 25,
-  "minutes": 1286,
-  "yellow": 3,
+  "games": 48,
+  "minutes": 2571,
+  "yellow": 6,
   "red": 0
  },
  {
   "name": "Roberto Fernández",
   "fullName": "Roberto Fernández Jaén",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 24,
   "height": 1.86,
   "country": "Spain",
@@ -7634,6 +8082,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "S. Van der Heyden",
+  "fullName": "Siebe Van der Heyden",
+  "position": "Defender",
+  "age": 27,
+  "height": 1.85,
+  "country": "Belgium",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 2,
+  "minutes": 96,
+  "yellow": 0,
+  "red": 0
+ },
+ {
   "name": "Samú Costa",
   "fullName": "Samuel de Almeida Costa",
   "position": "Midfielder",
@@ -7652,7 +8116,7 @@ window.PLAYERS = [
  {
   "name": "Samuel Lino",
   "fullName": "Samuel Dias Lino",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 26,
   "height": 1.7,
   "country": "Brazil",
@@ -8002,6 +8466,22 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "T. Asano",
+  "fullName": "Takuma Asano",
+  "position": "Attacker",
+  "age": 31,
+  "height": 1.73,
+  "country": "Japan",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 2,
+  "assists": 1,
+  "games": 23,
+  "minutes": 1067,
+  "yellow": 0,
+  "red": 0
+ },
+ {
   "name": "T. Barry",
   "fullName": "Thierno Barry",
   "position": "Attacker",
@@ -8178,9 +8658,25 @@ window.PLAYERS = [
   "red": 0
  },
  {
+  "name": "Toni Lato",
+  "fullName": "Antonio Latorre Grueso",
+  "position": "Defender",
+  "age": 28,
+  "height": 1.71,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 0,
+  "assists": 0,
+  "games": 30,
+  "minutes": 650,
+  "yellow": 1,
+  "red": 1
+ },
+ {
   "name": "Toni Martínez",
   "fullName": "Antonio Martínez López",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 29,
   "height": 1.87,
   "country": "Spain",
@@ -8340,7 +8836,7 @@ window.PLAYERS = [
  {
   "name": "V. Muriqi",
   "fullName": "Vedat Muriqi",
-  "position": "Forward",
+  "position": "Attacker",
   "age": 31,
   "height": 1.94,
   "country": "Kosovo",
@@ -8399,6 +8895,22 @@ window.PLAYERS = [
   "games": 1,
   "minutes": 5,
   "yellow": 0,
+  "red": 0
+ },
+ {
+  "name": "Valery",
+  "fullName": "Valery Fernández Estrada",
+  "position": "Defender",
+  "age": 26,
+  "height": 1.82,
+  "country": "Spain",
+  "number": "—",
+  "team": "Mallorca",
+  "goals": 2,
+  "assists": 0,
+  "games": 18,
+  "minutes": 294,
+  "yellow": 1,
   "red": 0
  },
  {
