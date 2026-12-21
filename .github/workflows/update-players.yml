@@ -2,7 +2,7 @@ name: Update player stats
 
 on:
   schedule:
-    - cron: '0 6 * * *'   # every day at 6:00 UTC (1 AM New York)
+    - cron: '30 0 * * *'  # every day at 00:30 UTC (7:30 PM New York), right after the free plan's daily limit resets
   workflow_dispatch:       # adds a "Run workflow" button
 
 permissions:

@@ -33,7 +33,15 @@ async function get(path, tries = 3) {
 
 // Turn one API record into the shape the website uses
 function toPlayer({ player, statistics }) {
-  const rows = statistics.filter(s => s.league && s.league.id === LA_LIGA);
+  // The same La Liga line can come back more than once: keep one line per team (the one with most games)
+  const perTeam = new Map();
+  for (const s of statistics) {
+    if (!s.league || s.league.id !== LA_LIGA) continue;
+    const t = s.team.id ?? s.team.name;
+    const had = perTeam.get(t);
+    if (!had || (s.games.appearences || 0) > (had.games.appearences || 0)) perTeam.set(t, s);
+  }
+  const rows = [...perTeam.values()];
   if (!rows.length) return null;
   const sum = f => rows.reduce((n, s) => n + (f(s) || 0), 0);
   const games = sum(s => s.games.appearences);
@@ -106,7 +114,12 @@ window.PLAYERS = ${JSON.stringify(players, null, 1)};
 `;
 const file = new URL('../players.js', import.meta.url);
 const list = JSON.stringify(players, null, 1);
-if (existsSync(file) && readFileSync(file, 'utf8').includes(list)) {
+const before = existsSync(file) ? readFileSync(file, 'utf8') : '';
+if (!complete && before.includes('"complete":true')) {
+  console.log('Download stopped early, keeping the complete list from last time');
+  process.exit(0);
+}
+if (before.includes(list)) {
   console.log('No stats changed since last time');
   process.exit(0);
 }
