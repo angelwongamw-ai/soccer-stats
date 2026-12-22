@@ -43,6 +43,9 @@ function toPlayer({ player, statistics }) {
   }
   const rows = [...perTeam.values()];
   if (!rows.length) return null;
+  // A La Liga season has 38 games: show what the data says for anyone above that, to find the problem
+  const total = rows.reduce((n, s) => n + (s.games.appearences || 0), 0);
+  if (total > 38) console.log('Too many games:', player.name, JSON.stringify(statistics.filter(s => s.league && s.league.id === LA_LIGA).map(s => ({ team: s.team, league: s.league, games: s.games.appearences, minutes: s.games.minutes, goals: s.goals.total }))));
   const sum = f => rows.reduce((n, s) => n + (f(s) || 0), 0);
   const games = sum(s => s.games.appearences);
   if (games === 0) return null; // skip players who never played
