@@ -41,11 +41,17 @@ function toPlayer({ player, statistics }) {
     const had = perTeam.get(t);
     if (!had || (s.games.appearences || 0) > (had.games.appearences || 0)) perTeam.set(t, s);
   }
-  const rows = [...perTeam.values()];
+  let rows = [...perTeam.values()];
   if (!rows.length) return null;
-  // A La Liga season has 38 games: show what the data says for anyone above that, to find the problem
-  const total = rows.reduce((n, s) => n + (s.games.appearences || 0), 0);
-  if (total > 38) console.log('Too many games:', player.name, JSON.stringify(statistics.filter(s => s.league && s.league.id === LA_LIGA).map(s => ({ team: s.team, league: s.league, games: s.games.appearences, minutes: s.games.minutes, goals: s.goals.total }))));
+  // The data sometimes adds a fake La Liga line under the team a player joined AFTER the season
+  // (for example Álex Baena under Atlético). Together that is more than 38 games, which can't happen.
+  // Then keep only the real line: fewest games, then one that has goals filled in, then the last one.
+  const gamesOf = r => r.games.appearences || 0;
+  if (rows.length > 1 && (rows.reduce((n, r) => n + gamesOf(r), 0) > 38 || new Set(rows.map(r => r.games.minutes)).size < rows.length)) {
+    const pick = rows.map((r, i) => ({ r, i })).sort((x, y) =>
+      gamesOf(x.r) - gamesOf(y.r) || (x.r.goals.total === null) - (y.r.goals.total === null) || y.i - x.i)[0].r;
+    rows = [pick];
+  }
   const sum = f => rows.reduce((n, s) => n + (f(s) || 0), 0);
   const games = sum(s => s.games.appearences);
   if (games === 0) return null; // skip players who never played
