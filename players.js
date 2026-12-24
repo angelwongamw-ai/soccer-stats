@@ -1,5 +1,5 @@
 // Made automatically by scripts/update-players.mjs. Don't edit by hand.
-window.PLAYERS_INFO = {"season":"2024-25","updated":"2026-12-21","source":"API-Football","complete":true};
+window.PLAYERS_INFO = {"season":"2024-25","updated":"2026-12-24","source":"API-Football","complete":true};
 window.PLAYERS = [
  {
   "name": "A. Abqar",
@@ -521,12 +521,12 @@ window.PLAYERS = [
   "height": 1.86,
   "country": "Belgium",
   "number": "—",
-  "team": "Girona",
+  "team": "Atletico Madrid",
   "goals": 0,
-  "assists": 2,
-  "games": 52,
-  "minutes": 1716,
-  "yellow": 2,
+  "assists": 1,
+  "games": 14,
+  "minutes": 858,
+  "yellow": 1,
   "red": 0
  },
  {
@@ -906,11 +906,11 @@ window.PLAYERS = [
   "country": "Spain",
   "number": "—",
   "team": "Villarreal",
-  "goals": 21,
-  "assists": 27,
-  "games": 96,
-  "minutes": 7816,
-  "yellow": 27,
+  "goals": 7,
+  "assists": 9,
+  "games": 32,
+  "minutes": 2607,
+  "yellow": 9,
   "red": 0
  },
  {
@@ -1018,12 +1018,12 @@ window.PLAYERS = [
   "country": "Spain",
   "number": "—",
   "team": "Celta Vigo",
-  "goals": 15,
-  "assists": 6,
-  "games": 87,
-  "minutes": 4114,
-  "yellow": 3,
-  "red": 3
+  "goals": 5,
+  "assists": 2,
+  "games": 26,
+  "minutes": 1371,
+  "yellow": 1,
+  "red": 1
  },
  {
   "name": "Álvaro Aguado",
@@ -1530,11 +1530,11 @@ window.PLAYERS = [
   "country": "Spain",
   "number": "—",
   "team": "Celta Vigo",
-  "goals": 22,
-  "assists": 9,
-  "games": 74,
-  "minutes": 3928,
-  "yellow": 4,
+  "goals": 11,
+  "assists": 3,
+  "games": 37,
+  "minutes": 1964,
+  "yellow": 2,
   "red": 0
  },
  {
@@ -1756,9 +1756,9 @@ window.PLAYERS = [
   "team": "Valladolid",
   "goals": 0,
   "assists": 0,
-  "games": 39,
-  "minutes": 1511,
-  "yellow": 2,
+  "games": 11,
+  "minutes": 755,
+  "yellow": 1,
   "red": 0
  },
  {
@@ -1898,11 +1898,11 @@ window.PLAYERS = [
   "country": "Spain",
   "number": "—",
   "team": "Espanyol",
-  "goals": 4,
-  "assists": 2,
-  "games": 70,
-  "minutes": 5117,
-  "yellow": 14,
+  "goals": 2,
+  "assists": 1,
+  "games": 34,
+  "minutes": 2557,
+  "yellow": 7,
   "red": 0
  },
  {
@@ -2633,11 +2633,11 @@ window.PLAYERS = [
   "height": 1.76,
   "country": "Spain",
   "number": "—",
-  "team": "Alaves",
-  "goals": 2,
-  "assists": 2,
-  "games": 52,
-  "minutes": 1220,
+  "team": "Villarreal",
+  "goals": 1,
+  "assists": 1,
+  "games": 21,
+  "minutes": 601,
   "yellow": 0,
   "red": 0
  },
@@ -3321,12 +3321,12 @@ window.PLAYERS = [
   "height": 1.75,
   "country": "Spain",
   "number": "—",
-  "team": "Rayo Vallecano",
+  "team": "Valencia",
   "goals": 0,
   "assists": 0,
-  "games": 57,
-  "minutes": 1157,
-  "yellow": 2,
+  "games": 26,
+  "minutes": 553,
+  "yellow": 1,
   "red": 0
  },
  {
@@ -4202,11 +4202,11 @@ window.PLAYERS = [
   "country": "USA",
   "number": "—",
   "team": "Real Betis",
-  "goals": 6,
-  "assists": 2,
-  "games": 59,
-  "minutes": 4288,
-  "yellow": 9,
+  "goals": 3,
+  "assists": 1,
+  "games": 28,
+  "minutes": 2143,
+  "yellow": 5,
   "red": 0
  },
  {
@@ -4287,22 +4287,6 @@ window.PLAYERS = [
   "games": 32,
   "minutes": 2516,
   "yellow": 4,
-  "red": 0
- },
- {
-  "name": "J. Mojica",
-  "fullName": "Johan Andrés Mojica Palacio",
-  "position": "Defender",
-  "age": 33,
-  "height": 1.85,
-  "country": "Colombia",
-  "number": "—",
-  "team": "Mallorca",
-  "goals": 1,
-  "assists": 2,
-  "games": 37,
-  "minutes": 2753,
-  "yellow": 5,
   "red": 0
  },
  {
@@ -4748,9 +4732,9 @@ window.PLAYERS = [
   "team": "Espanyol",
   "goals": 0,
   "assists": 0,
-  "games": 76,
-  "minutes": 6840,
-  "yellow": 4,
+  "games": 38,
+  "minutes": 3420,
+  "yellow": 2,
   "red": 0
  },
  {
@@ -5353,12 +5337,12 @@ window.PLAYERS = [
   "height": 1.76,
   "country": "Spain",
   "number": "—",
-  "team": "Getafe",
+  "team": "Villarreal",
   "goals": 0,
-  "assists": 2,
-  "games": 58,
-  "minutes": 4461,
-  "yellow": 14,
+  "assists": 1,
+  "games": 28,
+  "minutes": 2232,
+  "yellow": 7,
   "red": 0
  },
  {
@@ -6251,11 +6235,11 @@ window.PLAYERS = [
   "number": "—",
   "team": "Valladolid",
   "goals": 0,
-  "assists": 2,
-  "games": 63,
-  "minutes": 3512,
-  "yellow": 15,
-  "red": 5
+  "assists": 1,
+  "games": 30,
+  "minutes": 1751,
+  "yellow": 7,
+  "red": 2
  },
  {
   "name": "Maroan Sannadi",
@@ -7034,11 +7018,11 @@ window.PLAYERS = [
   "country": "Spain",
   "number": "—",
   "team": "Osasuna",
-  "goals": 2,
-  "assists": 2,
-  "games": 65,
-  "minutes": 2506,
-  "yellow": 8,
+  "goals": 1,
+  "assists": 1,
+  "games": 28,
+  "minutes": 1289,
+  "yellow": 4,
   "red": 0
  },
  {
@@ -7327,22 +7311,6 @@ window.PLAYERS = [
   "games": 37,
   "minutes": 459,
   "yellow": 3,
-  "red": 0
- },
- {
-  "name": "Peter",
-  "fullName": "Peter Federico González Carmona",
-  "position": "Attacker",
-  "age": 23,
-  "height": 1.8,
-  "country": "Spain",
-  "number": "—",
-  "team": "Getafe",
-  "goals": 0,
-  "assists": 0,
-  "games": 38,
-  "minutes": 466,
-  "yellow": 1,
   "red": 0
  },
  {
@@ -7641,11 +7609,11 @@ window.PLAYERS = [
   "height": 1.79,
   "country": "Spain",
   "number": "—",
-  "team": "Osasuna",
+  "team": "Valladolid",
   "goals": 0,
   "assists": 0,
-  "games": 25,
-  "minutes": 258,
+  "games": 2,
+  "minutes": 129,
   "yellow": 0,
   "red": 0
  },
@@ -7727,22 +7695,6 @@ window.PLAYERS = [
   "games": 1,
   "minutes": 9,
   "yellow": 0,
-  "red": 0
- },
- {
-  "name": "Robert Navarro",
-  "fullName": "Roberto Navarro Muñoz",
-  "position": "Midfielder",
-  "age": 23,
-  "height": 1.78,
-  "country": "Spain",
-  "number": "—",
-  "team": "Mallorca",
-  "goals": 2,
-  "assists": 0,
-  "games": 48,
-  "minutes": 2571,
-  "yellow": 6,
   "red": 0
  },
  {
@@ -7961,13 +7913,13 @@ window.PLAYERS = [
   "height": 1.8,
   "country": "Suriname",
   "number": "—",
-  "team": "Osasuna",
-  "goals": 4,
-  "assists": 2,
-  "games": 48,
-  "minutes": 1987,
-  "yellow": 2,
-  "red": 2
+  "team": "Real Sociedad",
+  "goals": 2,
+  "assists": 1,
+  "games": 22,
+  "minutes": 993,
+  "yellow": 1,
+  "red": 1
  },
  {
   "name": "S. Cissé",
@@ -8777,12 +8729,12 @@ window.PLAYERS = [
   "height": 1.86,
   "country": "Spain",
   "number": "—",
-  "team": "Celta Vigo",
+  "team": "Athletic Club",
   "goals": 0,
   "assists": 0,
-  "games": 43,
-  "minutes": 1289,
-  "yellow": 8,
+  "games": 10,
+  "minutes": 644,
+  "yellow": 4,
   "red": 0
  },
  {
@@ -9146,12 +9098,12 @@ window.PLAYERS = [
   "country": "Venezuela",
   "number": "—",
   "team": "Girona",
-  "goals": 8,
-  "assists": 6,
-  "games": 59,
-  "minutes": 4531,
-  "yellow": 20,
-  "red": 2
+  "goals": 4,
+  "assists": 3,
+  "games": 29,
+  "minutes": 2266,
+  "yellow": 10,
+  "red": 1
  },
  {
   "name": "Y. Neyou",
@@ -9162,11 +9114,11 @@ window.PLAYERS = [
   "country": "Cameroon",
   "number": "—",
   "team": "Leganes",
-  "goals": 2,
-  "assists": 2,
-  "games": 61,
-  "minutes": 4642,
-  "yellow": 28,
+  "goals": 1,
+  "assists": 1,
+  "games": 30,
+  "minutes": 2321,
+  "yellow": 14,
   "red": 0
  },
  {
